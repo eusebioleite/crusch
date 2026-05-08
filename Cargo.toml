@@ -1,0 +1,13 @@
+[package]
+name = "crusch"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+chrono = "0.4.44"
+clap = { version = "4.6.1", features = ["derive"] }
+cron = "0.16.0"
+ratatui = "0.30.0"
+serde = { version = "1.0.228", features = ["derive"] }
+tray-icon = "0.24.0"
+windows-service = "0.8.0"
